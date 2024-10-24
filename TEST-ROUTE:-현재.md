@@ -125,7 +125,7 @@
 
 ```
 
-    GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?sellerId=1&sellerName=12345
+    GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/seller?sellerId=1&sellerName=12345
 
 ```
 
@@ -143,7 +143,7 @@
 
 ```
 
-  POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller/card
+  POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/seller/card
   Content-Type: application/json
 
   {
