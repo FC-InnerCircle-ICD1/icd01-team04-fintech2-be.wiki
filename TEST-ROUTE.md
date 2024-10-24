@@ -1,5 +1,165 @@
 
+# 현재 
 
+
+## 결제 요청 
+
+```
+
+  POST http://localhost:5555/payment/request
+  Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+  X-Api-Key-State: TEST
+  X-Client-Id: 1
+  Content-Type: application/json
+
+  {
+    "sellerId": "1",
+    "orderId": "orderId",
+    "price": 770,
+    "type": "CARD",
+    "successUrl": "http://localhost:5555/success",
+    "failUrl": "http://localhost:5555/fail",
+    "paymentMethodDetails": {
+        "cardNumber": "1234-1234-1234-1234",
+        "cvc": "123",
+        "expireDate": "02/27",
+        "cardCompany": "030"
+    }
+  }
+
+```
+
+## 결제 승인
+
+```
+  POST http://localhost:5555/payment/12345/confirm
+  Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+  X-Api-Key-State: TEST
+  X-Client-Id: 1
+  Content-Type: application/json
+
+  {
+    "sellerId": "1",
+    "orderId": "orderId",
+    "paymentId": "a967c230-2410-4b0c-abce-5d804b432dbc",
+    "transactionId": "34f20c99-fe06-4629-b70b-6122f1785925",
+    "type": "CARD",
+    "paymentApproveDetails": {
+      "installmentPeriod": 3,
+      "price": 10000,
+      "cardIdentityCertifyNumber": "cert1234"
+    },
+    "paymentMethodDetails" :{
+      "cardNumber": "1234-5678-9012-3456",
+      "cvc": "123",
+      "expireDate": "12/26",
+      "cardCompany": "030"
+    }
+  }
+
+
+```
+
+## 결제 취소
+
+```
+
+  PUT http://localhost:5555/payment/1/reject
+  Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+  X-Api-Key-State: TEST
+  X-Client-Id: 1
+  Content-Type: application/json
+
+  {
+    "sellerId": "1",
+    "paymentId": "ef39e203-9ce2-4c93-b6fd-70deffd10527",
+    "transactionId": "987e6543-e89b-12d3-a456-426614174111",
+    "type": "CARD"
+  }
+
+
+```
+
+
+
+## 결제 환불
+
+
+
+```
+  PUT http://localhost:5555/payment/1/reject
+  Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+  X-Api-Key-State: TEST
+  X-Client-Id: 1
+  Content-Type: application/json
+
+  {
+    "sellerId": "1",
+    "paymentId": "ef39e203-9ce2-4c93-b6fd-70deffd10527",
+    "transactionId": "987e6543-e89b-12d3-a456-426614174111",
+    "type": "CARD"
+  }
+
+```
+
+
+
+## 상점 추가 필요 시 
+
+* 상점 등록
+
+```
+GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?sellerId=1&sellerName=12345
+
+```
+
+* 상점 1은 등록이 되어 있는 상태
+* sellerId: 원하는 상점 ID
+* sellerName: 원하는 상점 이름
+
+
+## 상점 카드 추가 필요 시 
+
+```
+
+  POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller/card
+  Content-Type: application/json
+
+  {
+    "sellerId": 1,
+    "paymentMethod": ["CREDIT_CARD", "NAVER"],
+    "cardCompany": ["NH", "KB"]
+  }
+
+```
+
+* sellerId: 등록된 상점 ID
+* paymentMethod: 현재 하기 결제 수단 등록 가능 
+* cardCompany: 현재 하기 카드 등록 가능 
+
+
+> paymentMethod
+
+* CREDIT_CARD("신용/체크 카드")
+* NAVER("네이버")
+* KAKAO("카카오")
+* TOSS("토스")
+* PAYCO("페이코")
+
+> cardCompany
+
+* NH("농협카드")
+* SH("신한카드")
+* KB("국민카드")
+* LOTTE("롯데카드")
+* HD("현대카드")
+
+```
+
+GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+
+```
 
 
 ----
