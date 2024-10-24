@@ -9,7 +9,7 @@
 * X-Client-Id: 1
 
 
-> 하단 API를 통한 임시 추가 가능 
+> 하단 API를 통한 상점 등록 / 키 발급 추가 가능 
 
 
 ## 결제 요청 
@@ -97,6 +97,7 @@
 
 
 ```
+
   PUT http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/payment/1/reject
   Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
   X-Api-Key-State: TEST
