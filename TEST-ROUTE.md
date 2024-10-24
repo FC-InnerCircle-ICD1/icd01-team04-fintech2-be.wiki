@@ -116,7 +116,12 @@
 
 ## 상점 추가 필요 시 
 
-* 상점 등록
+* 상점 등록 (임시) 
+
+* 원래 ADMIN 페이지로 가입해야 함
+* 개발 인원 및 시간 부족으로 인한 일시 프로세스 감소
+* 변경 예정
+
 
 ```
 GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?sellerId=1&sellerName=12345
@@ -129,6 +134,11 @@ GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?se
 
 
 ## 상점 카드 추가 필요 시 
+
+* 원래 ADMIN 페이지 내부 호출되어야 함 
+* 개발 인원 및 시간 부족으로 인한 일시 프로세스 감소
+* 변경 예정
+
 
 ```
 
@@ -164,12 +174,23 @@ GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?se
 * LOTTE("롯데카드")
 * HD("현대카드")
 
+## 카드 리스트 확인
+
+
+* 미 개발 상태 
+* 임시 더미 데이터 반환 
+
+
 ```
 
-GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller/1
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+  GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/cards
+  Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+  X-Api-Key-State: TEST
+  X-Client-Id: 1
+  Content-Type: application/json
 
 ```
+
 
 
 ----
