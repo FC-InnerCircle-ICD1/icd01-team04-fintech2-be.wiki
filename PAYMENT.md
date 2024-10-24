@@ -1,7 +1,9 @@
 ### 결제 요청
-POST http://localhost:1111/payment/quote
+POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/quote
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
+X-Api-Key-State: TEST
+X-Client-Id: 12345
 
 {
   "sellerId": "12345",
@@ -10,45 +12,53 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3O
 }
 
 ### 결제 승인
-POST http://localhost:1111/payment/approve
+POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/approve
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
+X-Api-Key-State: TEST
+X-Client-Id: 12345
 
 {
-  "paymentId": "cd79a03d-ade8-4384-bae8-b09fee1dd830"
+  "paymentId": "2422846d-d40f-4fd1-9200-d8ae90000c7a"
 }
 
 ### 결제 확정
-POST http://localhost:1111/payment/confirm
+POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/confirm
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
+X-Api-Key-State: TEST
+X-Client-Id: 12345
 
 {
-  "paymentId": "cd79a03d-ade8-4384-bae8-b09fee1dd830"
+  "paymentId": "2422846d-d40f-4fd1-9200-d8ae90000c7a"
 }
 
 ### 결제 취소
-POST http://localhost:1111/payment/cancel
+POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/cancel
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
+X-Api-Key-State: TEST
+X-Client-Id: 12345
 
 {
-  "paymentId": "cd79a03d-ade8-4384-bae8-b09fee1dd830"
+  "paymentId": "2422846d-d40f-4fd1-9200-d8ae90000c7a"
 }
 
 ### 결제 거절
-POST http://localhost:1111/payment/reject
+POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/reject
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
+X-Api-Key-State: TEST
+X-Client-Id: 12345
 
 {
-  "paymentId": "cd79a03d-ade8-4384-bae8-b09fee1dd830"
+  "paymentId": "097bf5bb-0c89-4b85-a9bc-c852e9f35d5f"
 }
 
 ### 결제 목록 조회
-GET http://localhost:1111/payment/seller/12345/list
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/seller/12345/list
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
 
 ### 결제 상세 정보 조회
-GET http://localhost:1111/payment/seller/12345/detail/67890
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:2222/payment/seller/12345/detail/097bf5bb-0c89-4b85-a9bc-c852e9f35d5f
+Authorization: Bearer test_d506aa6b8ec7471c89a155949eb163f7
