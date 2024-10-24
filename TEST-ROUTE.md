@@ -6,7 +6,7 @@
 
 ```
 
-  POST http://localhost:5555/payment/request
+  POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/payment/request
   Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
   X-Api-Key-State: TEST
   X-Client-Id: 1
@@ -17,8 +17,8 @@
     "orderId": "orderId",
     "price": 770,
     "type": "CARD",
-    "successUrl": "http://localhost:5555/success",
-    "failUrl": "http://localhost:5555/fail",
+    "successUrl": "http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/success",
+    "failUrl": "http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/fail",
     "paymentMethodDetails": {
         "cardNumber": "1234-1234-1234-1234",
         "cvc": "123",
@@ -32,7 +32,7 @@
 ## 결제 승인
 
 ```
-  POST http://localhost:5555/payment/12345/confirm
+  POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/payment/12345/confirm
   Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
   X-Api-Key-State: TEST
   X-Client-Id: 1
@@ -64,7 +64,7 @@
 
 ```
 
-  PUT http://localhost:5555/payment/1/reject
+  PUT http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/payment/1/reject
   Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
   X-Api-Key-State: TEST
   X-Client-Id: 1
@@ -87,7 +87,7 @@
 
 
 ```
-  PUT http://localhost:5555/payment/1/reject
+  PUT http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:5555/payment/1/reject
   Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
   X-Api-Key-State: TEST
   X-Client-Id: 1
