@@ -122,9 +122,9 @@
 * 개발 인원 및 시간 부족으로 인한 일시 프로세스 감소
 * 변경 예정
 
-
 ```
-GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?sellerId=1&sellerName=12345
+
+    GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?sellerId=1&sellerName=12345
 
 ```
 
@@ -209,14 +209,13 @@ GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/seller?se
 * 이에 따라 회원 가입 프로세스가 필요하나, 현재 상점 가입과 회원 가입이 매핑되어 있지 않은 상태
 * 상점 가입으로 회원 가입 진행 필요
 
-
 # 결제 등록
 
 ```
 
-Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
-X-Api-Key-State: TEST
-X-Client-Id: 1
+    Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+    X-Api-Key-State: TEST
+    X-Client-Id: 1
 
 ```
 
