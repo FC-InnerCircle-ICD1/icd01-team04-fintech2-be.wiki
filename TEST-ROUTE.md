@@ -1,6 +1,13 @@
 
 # 현재 
 
+## 요청 가능 키
+
+* 상점 ID: 1
+* Authorization: Bearer test_25098e1ab1374b45a3bd19c92718f976
+* X-Api-Key-State: TEST
+* X-Client-Id: 1
+
 
 ## 결제 요청 
 
