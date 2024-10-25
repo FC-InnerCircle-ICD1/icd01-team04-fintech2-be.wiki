@@ -1,6 +1,7 @@
 # 결제 요청
 
 ```
+
 POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/payment/quote
 Content-Type: application/json
 
@@ -16,6 +17,7 @@ Content-Type: application/json
 
 
 ```
+
 POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/payment/approve
 Content-Type: application/json
 
@@ -28,6 +30,7 @@ Content-Type: application/json
 # 결제 확정
 
 ```
+
 POST http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/payment/confirm
 Content-Type: application/json
 
@@ -64,6 +67,7 @@ Content-Type: application/json
 
 ```
   GET http://ec2-43-202-59-167.ap-northeast-2.compute.amazonaws.com:1111/payment/seller/12345/list
+
 ```
 
 # 결제 상세 정보 조회
